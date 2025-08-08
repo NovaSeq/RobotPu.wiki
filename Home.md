@@ -1,6 +1,6 @@
-# Welcome to RobotPu Wiki
+# Welcome to Robot PU Wiki
 
-![Pu Robot](https://robotgyms.com/wp-content/uploads/2023/10/Pu-1-1024x1024.jpg)
+![Robot PU](https://robotgyms.com/wp-content/uploads/2023/10/Pu-1-1024x1024.jpg)
 
 ## 🤖 About Robot Pu
 
