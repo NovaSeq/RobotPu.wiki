@@ -2,11 +2,11 @@
 
 ![Pu Robot](https://robotgyms.com/wp-content/uploads/2023/10/Pu-1-1024x1024.jpg)
 
-## 🤖 About Pu Robot
+## 🤖 About Robot Pu
 
 Pu is an intelligent, programmable robot designed for entertainment, education, and creative exploration. Built with MicroPython, Pu offers a hands-on learning experience in robotics and programming.
 
-You can purchase robot Pu from 
+You can purchase Robot PU from 
 [![Buy on Amazon](https://img.shields.io/badge/Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/Robot-Programmable-Interactive-Upgradable-Self-Balancing/dp/B0DR8RGVXN)
 
 ### Quick Links
