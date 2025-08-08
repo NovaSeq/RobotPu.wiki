@@ -7,19 +7,23 @@ from pu_robot import Robot
 robot = Robot()
 
 # Basic movement
-robot.forward(speed=50)  # Move forward at 50% speed
-robot.backward(speed=50)
-robot.left(speed=50)
-robot.right(speed=50)
-robot.stop()
+robot.walk(3, -0.5)
+robot.side_step(0.5)
+robot.jump()
+robot.kick()
+robot.dance()
+robot.fall()
+robot.fetal()   
+robot.explore() 
+robot.joystick() 
+robot.sleep()
+robot.stand()
+robot.talk("Hello")
+robot.sing("C4:4")
+robot.calibrate()   
+robot.set_group(166)
+robot.display()
 
-# Precise movement
-robot.drive(left_speed, right_speed)  # -100 to 100
-
-# Advanced movement
-robot.spin_left(speed=50)   # Rotate left in place
-robot.spin_right(speed=50)  # Rotate right in place
-robot.arc(radius, speed)    # Move in an arc
 ```
 
 ## Sensors
