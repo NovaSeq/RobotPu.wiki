@@ -26,4 +26,4 @@ Pu is an intelligent, programmable robot designed for entertainment, education, 
 🚧 Under Active Development
 
 ## License
-This project is licensed under the terms of the [MIT License](LICENSE).
+This project is licensed under the terms of the [Apache-2.0 License](../LICENSE).
