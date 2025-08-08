@@ -56,13 +56,17 @@ Follow Pu Robot's journey and join our community:
 ## 🛒 Where to Buy Robot PU
 Get your own Robot PU from our trusted partners:
 
-<div align="center" style="margin: 20px 0;">
-  <a href="https://www.amazon.com/Robot-Programmable-Interactive-Upgradable-Self-Balancing/dp/B0DR8RGVXN" target="_blank" style="margin: 0 10px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg" alt="Amazon" width="80" height="80">
-    <div>Amazon Store</div>
-  </a>
-  <a href="https://robotgyms.com/product/robot-pu/" target="_blank" style="margin: 0 10px;">
-    <img src="https://robotgyms.com/wp-content/uploads/2018/01/logo_3-01.png" alt="RobotGyms" width="80" height="80">
-    <div>RobotGyms Store</div>
-  </a>
+<div align="center" style="display: flex; justify-content: center; gap: 30px; margin: 25px 0; flex-wrap: wrap;">
+  <div style="text-align: center;">
+    <a href="https://www.amazon.com/Robot-Programmable-Interactive-Upgradable-Self-Balancing/dp/B0DR8RGVXN" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg" alt="Amazon" width="80" height="80">
+      <div style="margin-top: 8px; font-weight: 500;">Amazon Store</div>
+    </a>
+  </div>
+  <div style="text-align: center;">
+    <a href="https://robotgyms.com/product/robot-pu/" target="_blank">
+      <img src="https://robotgyms.com/wp-content/uploads/2018/01/logo_3-01.png" alt="RobotGyms" width="80" height="80">
+      <div style="margin-top: 8px; font-weight: 500;">RobotGyms Store</div>
+    </a>
+  </div>
 </div>
