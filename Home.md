@@ -6,9 +6,6 @@
 
 Pu is an intelligent, programmable robot designed for entertainment, education, and creative exploration. Built with MicroPython, Pu offers a hands-on learning experience in robotics and programming.
 
-You can purchase Robot PU from 
-[![Buy on Amazon](https://img.shields.io/badge/Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/Robot-Programmable-Interactive-Upgradable-Self-Balancing/dp/B0DR8RGVXN) [![Buy on RobotGyms](https://img.shields.io/badge/RobotGyms-FF6B00?style=for-the-badge&logo=robot&logoColor=white)](https://robotgyms.com/product/robot-pu/)
-
 ### Quick Links
 - [Getting Started](Getting-Started)
 - [Hardware Setup](Hardware-Setup)
@@ -29,6 +26,20 @@ You can purchase Robot PU from
 
 ## Project Status
 🚧 Under Active Development
+
+## 🛒 Where to Buy Robot PU
+Get your own Robot PU from our trusted partners:
+
+<div align="center" style="margin: 20px 0;">
+  <a href="https://www.amazon.com/Robot-Programmable-Interactive-Upgradable-Self-Balancing/dp/B0DR8RGVXN" target="_blank" style="margin: 0 10px;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg" alt="Amazon" width="80" height="80">
+    <div>Amazon Store</div>
+  </a>
+  <a href="https://robotgyms.com/product/robot-pu/" target="_blank" style="margin: 0 10px;">
+    <img src="https://robotgyms.com/wp-content/uploads/2023/10/cropped-favicon-32x32.png" alt="RobotGyms" width="80" height="80">
+    <div>RobotGyms Store</div>
+  </a>
+</div>
 
 ## 🌐 Connect with Us
 Follow Pu Robot's journey and join our community:
