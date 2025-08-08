@@ -35,7 +35,7 @@ Follow Pu Robot's journey and join our community:
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/RobotPu)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/robotpu)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/robotpu)
-[TikTok](https://www.tiktok.com/@thestoryofpu)
+[![TikTok](https://img.shields.io/badge/TikTok-FF0000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@thestoryofpu)
 
 
 ## License
