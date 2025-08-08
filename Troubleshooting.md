@@ -97,7 +97,7 @@ If you can't resolve your issue:
 
 ## Factory Reset
 If all else fails, you can perform a factory reset:
-1. Download the latest [MicroPython hex file](https://microbit.org/get-started/user-guide/firmware/)
+1. Download the latest [RobotPu hex file](https://robotgyms.com/courses/the-story-of-pu-book-1-pair-up/lessons/the-user-manual-of-pu/topic/how-to-update-programs-for-pu/)
 2. Drag and drop the hex file onto the micro:bit drive
 3. Wait for the yellow LED to stop flashing
 4. Your Pu robot should now be reset to factory settings
