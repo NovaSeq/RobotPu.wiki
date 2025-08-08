@@ -27,6 +27,9 @@ Pu is an intelligent, programmable robot designed for entertainment, education, 
 ## Project Status
 🚧 Under Active Development
 
+## License
+This project is licensed under the terms of the [Apache-2.0 License](../LICENSE).
+
 ## 🌐 Connect with Us
 Follow Pu Robot's journey and join our community:
 
@@ -36,9 +39,6 @@ Follow Pu Robot's journey and join our community:
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/storyofrobotpu)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/robotpu)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NovaSeq/RobotPu)
-
-## License
-This project is licensed under the terms of the [Apache-2.0 License](../LICENSE).
 
 ## 🛒 Where to Buy Robot PU
 Get your own Robot PU from our trusted partners:
