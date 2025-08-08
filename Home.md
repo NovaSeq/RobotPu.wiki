@@ -36,7 +36,7 @@ Get your own Robot PU from our trusted partners:
     <div>Amazon Store</div>
   </a>
   <a href="https://robotgyms.com/product/robot-pu/" target="_blank" style="margin: 0 10px;">
-    <img src="https://robotgyms.com/wp-content/uploads/2023/10/cropped-favicon-32x32.png" alt="RobotGyms" width="80" height="80">
+    <img src="https://robotgyms.com/wp-content/uploads/2018/01/logo_3-01.png" alt="RobotGyms" width="80" height="80">
     <div>RobotGyms Store</div>
   </a>
 </div>
