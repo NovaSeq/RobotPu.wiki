@@ -21,6 +21,8 @@ Pu is an intelligent, programmable robot designed for entertainment, education, 
 - Programmable with MicroPython
 - Expandable with custom modules
 - Active community support
+- Open source
+- Ideal for classroom, hackathons and competitions
 
 ## Project Status
 🚧 Under Active Development
