@@ -41,9 +41,9 @@ robot = Robot()
 
 while True:
     if button_a.is_pressed():
-        robot.forward(50)  # Move forward when button A is pressed
+        robot.walk(3, 0)  # Move forward when button A is pressed
     elif button_b.is_pressed():
-        robot.spin_right(30)  # Spin right when button B is pressed
+        robot.walk(-3, 0.5)  # Spin backward right when button B is pressed
     else:
         robot.stop()  # Stop when no buttons are pressed
     
