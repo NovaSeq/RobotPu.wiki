@@ -24,6 +24,7 @@ Pu is an intelligent, programmable robot designed for entertainment, education, 
 
 ### 💻 Programming & Development
 - **MicroPython Powered**: Easy-to-learn programming language for all skill levels
+- **Beginner-Friendly**: Also support intuitive block-based programming for new coders
 - **Comprehensive API**: Well-documented interfaces for complete control
 - **Open Source**: Full access to source code for customization and learning
 
