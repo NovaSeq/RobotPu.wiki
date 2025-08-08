@@ -34,7 +34,7 @@ Pu is an intelligent, programmable robot designed for entertainment, education, 
 - **Active Community**: Join a growing network of developers and educators
 
 ### 🌟 Creative Potential
-- **AI Integration**: Built-in support for machine learning and AI projects
+- **AI Integration**: Supports for machine learning and AI projects
 - **Expandable Platform**: Add-ons and extensions for endless possibilities
 - **Competition Ready**: Ideal for robotics competitions and hackathons
 
